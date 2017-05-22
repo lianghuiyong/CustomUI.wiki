@@ -5,7 +5,7 @@
     app:radius :拐角半径
     app:buttonColor: 按钮颜色（支持Color style）
 ```
-
+## Color style
 ```xml
     <selector xmlns:android="http://schemas.android.com/apk/res/android">
         <!--pressed-->
