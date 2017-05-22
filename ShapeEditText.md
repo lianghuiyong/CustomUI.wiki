@@ -19,6 +19,7 @@
     </selector>
 ```
 
+## 示例
 ```xml
         <com.better.customui.widget.ShapeEditText
             android:layout_weight="1"
