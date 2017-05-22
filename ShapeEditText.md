@@ -18,3 +18,16 @@
         <item android:color="#EE2420"/>
     </selector>
 ```
+
+```xml
+        <com.better.customui.widget.ShapeEditText
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:hint="Edit"
+            app:radius="1dp"
+            app:stroke="0.2dp"
+            app:buttonColor="@color/green"/>
+```
